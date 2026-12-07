@@ -61,36 +61,6 @@ Work experience
   * IT operations & support
   * certified ISMS Security Officer according to ISO/IEC 27001
 
-Skills
-======
-* Software development
-  * Python
-  * Bash
-  * Git
-  * Linux
-  * C
-  * Java
-  * Docker
-  * Object-oriented programming
-  * High-performance computing
-  * Agile development
-* Machine learning & data science
-  * PyTorch
-  * Polars
-  * Pandas
-  * Matplotlib/Seaborn
-  * ggplot
-  * WandB
-  * Huggingface
-  * R
-  * Jupyter
-* Biology
-  * Molecular biology
-  * Proteomics
-  * Evolutionary biology
-  * Genomics
-  * Neurobiology
-
 Languages
 =========
 * German (native)
